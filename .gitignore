@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+
+# 构建产物（由 GitHub Actions 生成，不需要提交）
+dist/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
